@@ -23,8 +23,8 @@ git clone https://github.com/jocile/webdesigne-clinica.git
 ## Exercícios sugeridos
 
 1. **Celular:** com uma `@media (max-width: 600px)`, ponha o menu acima do conteúdo. Pronto quando nenhuma das quatro páginas tiver rolagem horizontal em 390 px de largura.
-2. **Caça aos defeitos:** o botão "Marque seu atendimento!" não leva ao contato. Ache o motivo e corrija.
-3. **Acessibilidade:** ligue cada `label` ao seu campo e descreva as imagens que estão sem `alt`.
+2. **Caça aos defeitos:** volte à primeira versão, com `git switch --detach 3b95946`. Nela, o botão "Marque seu atendimento!" não leva ao contato. Ache o motivo e corrija.
+3. **Acessibilidade:** ligue cada `label` ao seu campo e descreva as imagens que estão sem `alt`, também na primeira versão.
 
 ## Origem
 
