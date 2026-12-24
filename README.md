@@ -1,83 +1,33 @@
-# Trilha HTML - Dio.me
+# Site de clínica médica
 
-<https://github.com/jocile/webdesigne-clinica>
+Site de quatro páginas para uma clínica **fictícia**: apresentação, sobre a clínica, horários com preços e contato com mapa e formulário. Mostra como uma clínica pequena organiza na web o que o paciente mais procura: quando atende, quanto custa e onde fica.
 
-## Módulo 02 - HTML I - Conceitos Básicos
+**Veja no ar:** <https://jocile.github.io/webdesigne-clinica/>
 
-Este desafio tem como objetivo, criar um site "quase" completo, com tudo o que vimos neste módulo. Os temas que deverão ser abordados são:
+## Como executar
 
-- Formulários
-- Estruturação e formatação de texto
-- Mídias
-- Tabelas
+Não precisa instalar nada. Baixe o repositório e abra o `index.html` no navegador:
 
-Além de outros recursos falados nas aulas!
+```bash
+git clone https://github.com/jocile/webdesigne-clinica.git
+```
 
-## Instruções
+## Tecnologias e decisões
 
-1. Você deve criar um site de uma clínica médica (você escolhe a especialidade)
-2. Este site deve conter o seguinte menu de navegação:
-    - Página Principal
-    - Sobre a clínica
-    - Horário de Atendimento
-    - Contato
-3. Deve, obrigatoriamente, utilizar todas os assuntos abordados nas aulas.
+- HTML e CSS puros, sem framework e sem JavaScript.
+- Um único arquivo de estilos, `base.css`, para as quatro páginas.
+- Menu lateral e conteúdo lado a lado com **Flexbox**.
+- O formulário é só visual: não envia mensagem.
+- O layout foi feito para computador e ainda não se adapta ao celular.
 
-Abaixo como cada página deve ser criada e estruturada.
+## Exercícios sugeridos
 
-### Estrutura das páginas
+1. **Celular:** com uma `@media (max-width: 600px)`, ponha o menu acima do conteúdo. Pronto quando nenhuma das quatro páginas tiver rolagem horizontal em 390 px de largura.
+2. **Caça aos defeitos:** volte à primeira versão, com `git switch --detach 3b95946`. Nela, o botão "Marque seu atendimento!" não leva ao contato. Ache o motivo e corrija.
+3. **Acessibilidade:** ligue cada `label` ao seu campo e descreva as imagens que estão sem `alt`, também na primeira versão.
 
-Todas as páginas terão que seguir um padrão pré-definido. Como não aprendemos sobre CSS ainda, utilize o arquivo `template.html` para utilizar como base. Ele segue uma estrutura semelhante a image abaixo.
+## Origem
 
-![Estrutura](assets/img/estrutura.png)
+Desafio do módulo "HTML I - Conceitos Básicos", da trilha HTML da DIO.
 
-\* _No template tem algumas cores mas é apenas para melhor visualização. Fique a vontade para alterar da melhor forma._
-
-No **Menu**, ficará localizado o menu de navegação (ah vá!), no **Header** de cada página ficará uma imagem, no **Footer** informações de contato, e o **Content** é o conteúdo de cada página.
-
-### Página Principal
-
-1. Deve ter uma imagem no **Header**.
-2. Em **Content** uma breve descrição sobre a clínica.
-3. **Menu** e **Footer** padrões em todas as páginas.
-
-### Sobre a clínica
-
-1. Deve ter uma imagem diferente no **Header**.
-2. Em **Content** um texto falando sobre a clínica.
-3. **Menu** e **Footer** padrões em todas as páginas.
-
-### Horário de Atendimento
-
-1. Deve ter uma imagem diferente no **Header**.
-2. Em **Content** um pequeno texto falando sobre os serviços, e uma tabela de preços, onde cada linha é um serviço, com o preço de cada um de acordo com os dias da semana.
-
-|Serviços |Segunda a Sexta | Sábados | Feriados |
-|---|---|---|---|
-|Clínica geral | 08h - 19h  | 08h - 14h | 08h - 14h  |
-|Psicologia | 08h - 19h  | 08h - 14h | 08h - 14h  |
-|Pediatria | 08h - 19h  | 08h - 18h | - |
-|Oftalmologia | 08h - 19h  | 08h - 18h | - |
-|||||
-
-3. **Menu** e **Footer** padrões em todas as páginas.
-
-### Contato
-
-1. Deve ter uma imagem diferente no **Header**.
-2. Em **Content** deve ter:
-    - Os telefones de contato (celular e whatsapp)
-    - Endereço completo da clínica
-    - Um Iframe com o Google Maps apontando o endereço da clínica
-    - Um formulário de contato com:
-        - Nome (type="text")
-        - E-mail (type="email")
-        - Assunto (type="text")
-        - Mensagem (textarea)
-        - Botões de envias e limpar formulário
-
-3. **Menu** e **Footer** padrões em todas as páginas.
-
-Desafio está lançado! Com tudo que aprendemos no Módulo II é perfeitamente possível criar este site!
-
-Bora pra cima!
+**Crédito:** o site partiu de código pronto, do curso ou de outra pessoa, e não foi escrito do zero por mim. O nome de quem escreveu o original não foi encontrado; se for você, abra uma issue para receber o crédito.
